@@ -89,7 +89,7 @@ I'm a full-stack developer who loves turning ideas into reality. I specialize in
     🌐⬇️ My Portfolio Website :
   
 
-  https://md-kamran-portfolio-1.netlify.app/
+ https://md-kamranportfolio.netlify.app/
 
 ---
 
