@@ -1,4 +1,4 @@
-<img width="800" height="500" alt="image" src="https://19macademy.com/wp-content/uploads/2025/07/Web-Development-1024x576.jpg" />
+<img width="1000" height="800" alt="image" src="github-banner.png" />
 
 
 
