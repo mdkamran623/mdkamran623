@@ -70,9 +70,12 @@ I'm a full-stack developer who loves turning ideas into reality. I specialize in
 
 ## 🚀 Featured Projects
 
-*Coming soon...*
+## 🚀 Featured Projects
 
----
+- **Mausam Ganga** — Personalized weather app built for Smart India Hackathon 2026 (SIH26076).
+- **Swasthya-Drishti 1.0** — AI-powered district health dashboard using Flask and Gemini 1.5 Flash.
+- **MACET AI Assistant** — Gemini-powered college assistant built during IBM SkillsBuild internship.
+- **Blinkit Sales & Marketing Dashboard** — Interactive analytics dashboard.
 
 ## 🎓 Currently Learning
 
@@ -86,14 +89,9 @@ I'm a full-stack developer who loves turning ideas into reality. I specialize in
 ## 📫 Let's Connect!
 
 - 💼 **GitHub:** [@mdkamran623](https://github.com/mdkamran623)
-- 🔗 **LinkedIn:** https://www.linkedin.com/in/md-kamran-365626373/
+- 🔗 **LinkedIn:** [Md Kamran](https://linkedin.com)
+- 🌐 **Portfolio Website:** [md-kamranportfolio.netlify.app](https://netlify.app)
 
-    🌐⬇️ My Portfolio Website :
-  
-
- https://md-kamranportfolio.netlify.app/
-
----
 
 ## 💬 Fun Fact
 
@@ -105,4 +103,4 @@ I'm a full-stack developer who loves turning ideas into reality. I specialize in
 
 ---
 
-*Last Updated: April 2026*
+*Last Updated: DEC 2026*
