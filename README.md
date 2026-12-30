@@ -68,7 +68,7 @@ I'm a full-stack developer who loves turning ideas into reality. I specialize in
 
 ---
 
-## 🚀 Featured Projects
+
 
 ## 🚀 Featured Projects
 
