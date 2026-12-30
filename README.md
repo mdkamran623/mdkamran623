@@ -14,9 +14,11 @@
 
 # 👋 Hi, I'm MD KAMRAN
 
-**Web Developer | Python Programmer** 🚀
+**B.Tech CSE (Data Science) Student at MACET, Patna | Full Stack & AI Developer** 🚀
 
-Passionate about building cool projects and creating amazing digital experiences!
+I build practical AI-powered web tools, dashboards, and full-stack apps.
+
+
 
 ---
 
